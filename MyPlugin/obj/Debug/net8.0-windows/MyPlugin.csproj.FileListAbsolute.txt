@@ -1,0 +1,16 @@
+D:\Projects\ntp-land-to-system\MyPlugin\bin\Debug\net8.0-windows\icon.png
+D:\Projects\ntp-land-to-system\MyPlugin\bin\Debug\net8.0-windows\manifest.yml
+D:\Projects\ntp-land-to-system\MyPlugin\bin\Debug\net8.0-windows\README.md
+D:\Projects\ntp-land-to-system\MyPlugin\bin\Debug\net8.0-windows\MyPlugin.deps.json
+D:\Projects\ntp-land-to-system\MyPlugin\bin\Debug\net8.0-windows\MyPlugin.dll
+D:\Projects\ntp-land-to-system\MyPlugin\bin\Debug\net8.0-windows\MyPlugin.pdb
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.csproj.AssemblyReference.cache
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\Avalonia\Resources.Inputs.cache
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.AssemblyInfoInputs.cache
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.AssemblyInfo.cs
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.csproj.CoreCompileInputs.cache
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.dll
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\refint\MyPlugin.dll
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\MyPlugin.pdb
+D:\Projects\ntp-land-to-system\MyPlugin\obj\Debug\net8.0-windows\ref\MyPlugin.dll

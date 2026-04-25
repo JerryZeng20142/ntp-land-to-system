@@ -1,0 +1,589 @@
+is_global = true
+build_property.AvaloniaNameGeneratorIsEnabled = true
+build_property.AvaloniaNameGeneratorBehavior = InitializeComponent
+build_property.AvaloniaNameGeneratorDefaultFieldModifier = internal
+build_property.AvaloniaNameGeneratorFilterByPath = *
+build_property.AvaloniaNameGeneratorFilterByNamespace = *
+build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassName
+build_property.AvaloniaNameGeneratorAttachDevTools = true
+build_property.TargetFramework = net8.0-windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 7.0
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MyPlugin
+build_property.ProjectDir = d:\Projects\ntp-land-to-system\MyPlugin\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Abstractions/Controls/ProfileTransferProviders/GenericImportProviderBase.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/AnimatedIconButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/AnnouncementControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/AppToastAdorner.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/AttachedSettingsControlPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Automation/ActionControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Automation/ActionItemControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Automation/ActionSetRunningControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Automation/TriggerSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Automation/TriggerSettingsControlPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/ComponentAdvancedSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/ComponentPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/CredentialEditControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/DevelopmentBuildAdorner.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/DocumentReaderWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/DrawerHost.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Emptiable.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Empty.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Field.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/FluentIcon.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/HighlightBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/IconSources/AdvacnedImageIcon.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/IconText.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/LessonsControls/LessonControlExpanded.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/LessonsControls/LessonControlMinimized.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/LessonsControls/LessonControlSeperator.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/LessonsControls/LessonsListBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/LucideIcon.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/NotificationTemplates/RollingTextTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/NotificationTemplates/SimpleTextOverlayTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/NotificationTemplates/Templates.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/NotificationTemplates/TwoIconsMaskTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/RootAttachedSettingsDependencyControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Ruleset/RulesetControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Ruleset/RulesetSettingsControlPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Ruleset/RulesetStringMatchingSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Shimmer.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/StarRailLoadingControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/StickerControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/StickyScrollViewer.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/TeyvatLoadingControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/Thing.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/TouchDragThumb.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Controls/VerticalDrawer.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/StylesBase.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/ThemeBase.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/ChipListBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/ComponentsPanelStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/Generic.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/Layers.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/MenuItemStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/NavigationBackButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/PopupAnimations.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/RichTextStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/SlidingListBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/StackPanelIntroAnimation.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/TabStrip.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/TextBaselineFixes.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/TextSelectionHandle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/Utils.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.Core/Themes/WrapPanelResizingAnimation.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland.ExamplePlugin/Views/SettingsPages/HelloSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/App.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/AuthorizeProviderPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ClassPlanGroupItemControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/SeparatorComponent.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/SlideComponent.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/SlideComponentSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/StackComponent.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/TextComponent.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/TextComponentSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/WeatherComponent.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Components/WeatherComponentSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/DataOperatingIndicator.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Demo/ThemeDemo.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/EditMode/EditableComponentsListBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/EditMode/EditModeView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/JoinManagementDialog.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ListDetailView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/MainWindowLine.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationEffects/RippleEffect.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviderSettingsIndicatorControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/AfterSchoolNotificationProvider.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/AfterSchoolNotificationProviderSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/ClassNotificationProviderControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/ClassNotificationProviderSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/WeatherForecastNotificationProvider.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/WeatherHourlyForecastNotificationProvider.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/WeatherNotificationProviderControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/NotificationProviders/WeatherNotificationProviderSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/OobeIntroAnimationControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/RuleSettingsControls/CurrentSubjectRuleSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/RuleSettingsControls/CurrentWeatherRuleSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/RuleSettingsControls/RainTimeRuleSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/RuleSettingsControls/SunRiseSetRuleSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/RuleSettingsControls/TimeStateRuleSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/RuleSettingsControls/WindowStatusRuleSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ScheduleCalendarControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ScheduleDataGrid/ScheduleDataGrid.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ScheduleDataGrid/ScheduleDataGridCellControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ScheduleDataGrid/ScheduleDataGridColHeaderControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/ScheduleDayControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/SpeechProviderSettingsControls/EdgeTtsSpeechServiceSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/SpeechProviderSettingsControls/GptSovitsSpeechServiceSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TimeLine/TimeLineListAdornerStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TimeLine/TimeLineListControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TimeLine/TimeLineListItemControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TimeLine/TimeLineListItemExpandingAdornerControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TimeLine/TimeLineListItemSeparatorAdornerControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TimeRuleEditControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TriggerSettingsControls/CronTriggerSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TriggerSettingsControls/PreTimePointTriggerSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TriggerSettingsControls/SignalTriggerSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TriggerSettingsControls/TrayMenuTriggerSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TriggerSettingsControls/UriTriggerSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TutorialEditor/TutorialActionsEditControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Tutorial/TutorialHighlightControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/Tutorial/TutorialSpotlightControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/TypingControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherIcons/FluentDesignWeatherIconTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherIcons/Index.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherIcons/LucideWeatherIconTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherIcons/SFSymbolsWeatherIconTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherIcons/SimpleTextWeatherIconTemplate.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherPackIconControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeatherRangePackIconControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WeekOffsetSettingsControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WorkflowProgressIndicatorControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Controls/WorkflowProgressIndicatorItemControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/MainWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Themes/DarkTheme.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Themes/LightTheme.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/AppLogsWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/AuthorizeWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/ClassChangingWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/ClassPlanDetailsWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/CrashWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/DataTransferPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/DataTransferWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/DevPortalWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/ProfileSettingsWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/RecoveryPages/HomePage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/RecoveryPages/RecoverBackupPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/RecoveryWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/RefreshingScopesConfigDialog.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/ScreenshotHelperWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/AboutSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/AdvancedSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/AppearanceSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/AutomationSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ClockSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ComponentsSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/DebugPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ErrorSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/GeneralSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ManagementCredentialsSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ManagementPolicySettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ManagementSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/NotificationSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/PluginsSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/PrivacySettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/RefreshingSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/StorageSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/TestSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/ThemesSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/UpdateSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/WeatherSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingPages/WindowSettingsPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SettingsWindowNew.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/SplashWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/TimeAdjustmentWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/TopmostEffectWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/TutorialCenterWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/TutorialControllerWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/TutorialEditorWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/AppearancePage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/ColorThemePage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/FinishPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/GeneralPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/LicensePage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/RefreshingPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/SystemPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomePages/WelcomePage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WelcomeWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/Views/WindowRuleDebugWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/XamlThemes/ClassicTheme/Styles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/XamlThemes/FluentTheme/Styles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[d:/Projects/ntp-land-to-system/MyPlugin/ClassIsland/ClassIsland/XamlThemes/TestInternalTheme/Styles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
